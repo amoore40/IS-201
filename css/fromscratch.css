@@ -1,0 +1,1197 @@
+/* Anna's travel journal — custom styles written for this page. */
+:root {
+    --ink: #26372f;
+    --muted: #6d786f;
+    --paper: #f6f4ed;
+    --card: #fffefa;
+    --sage: #879b83;
+    --deep-sage: #354b3e;
+    --blue: #9ab9bd;
+    --terracotta: #bd735b;
+    --line: #d9ded5;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+a {
+    color: inherit;
+}
+
+.page-width {
+    width: min(1120px, calc(100% - 56px));
+    margin-inline: auto;
+}
+
+.site-header {
+    min-height: 78px;
+    padding: 12px max(28px, calc((100vw - 1120px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 28px;
+    border-bottom: 1px solid var(--line);
+    background: #f6f4edeb;
+}
+
+.wordmark {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--deep-sage);
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.1;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.wordmark small {
+    display: block;
+    padding-top: 4px;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.wordmark-mark {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #aebba8;
+    border-radius: 50%;
+    color: var(--terracotta);
+    font-family: var(--serif);
+    font-size: 14px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 1 1 640px;
+    flex-wrap: wrap;
+    gap: 8px clamp(12px, 1.8vw, 23px);
+}
+
+.main-nav a {
+    color: #4e5b52;
+    font-size: 12px;
+    font-weight: 650;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible,
+.text-link:hover,
+.video-credit a:hover {
+    color: var(--terracotta);
+}
+
+.hero {
+    min-height: 570px;
+    padding-block: 68px 84px;
+    display: grid;
+    grid-template-columns: 1fr .88fr;
+    align-items: center;
+    gap: clamp(42px, 8vw, 105px);
+}
+
+.hero-copy {
+    max-width: 540px;
+}
+
+.eyebrow {
+    margin: 0 0 13px;
+    color: var(--terracotta);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .19em;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p,
+figure {
+    margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--deep-sage);
+    font-family: var(--serif);
+    font-weight: 500;
+    letter-spacing: -.035em;
+}
+
+h1 {
+    max-width: 620px;
+    margin-bottom: 22px;
+    font-size: clamp(46px, 6.4vw, 76px);
+    line-height: 1.03;
+}
+
+.hero-intro {
+    max-width: 520px;
+    margin-bottom: 28px;
+    color: #57645b;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.button {
+    min-height: 50px;
+    padding: 12px 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 750;
+    text-decoration: none;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.button-primary {
+    color: #fffefa;
+    background: var(--deep-sage);
+}
+
+.button-primary:hover,
+.button-primary:focus-visible {
+    background: var(--terracotta);
+    transform: translateY(-2px);
+}
+
+.hero-note {
+    margin: 15px 0 0;
+    color: var(--muted);
+    font-family: var(--serif);
+    font-size: 13px;
+    font-style: italic;
+}
+
+.hero-photo {
+    position: relative;
+    height: 420px;
+    margin: 0;
+    padding: 10px;
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) 40px;
+    background: var(--card);
+    box-shadow: 0 18px 45px #28372c1a;
+    transform: rotate(1.2deg);
+}
+
+.hero-photo img {
+    object-position: center 48%;
+}
+
+.hero-photo figcaption,
+.destination-photo figcaption,
+.kenya-gallery figcaption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    color: var(--deep-sage);
+    font-family: var(--serif);
+    font-size: 13px;
+}
+
+.hero-photo figcaption {
+    height: 40px;
+    padding-inline: 5px;
+}
+
+.hero-photo figcaption span:last-child,
+.destination-photo figcaption span {
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 10px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.photo-stamp {
+    position: absolute;
+    right: -25px;
+    bottom: 48px;
+    width: 73px;
+    height: 73px;
+    display: grid;
+    place-content: center;
+    border: 1px solid #fffefa;
+    border-radius: 50%;
+    color: #fffefa;
+    background: var(--terracotta);
+    font-family: var(--serif);
+    font-size: 15px;
+    line-height: 1.08;
+    text-align: center;
+    transform: rotate(9deg);
+}
+
+.travel-section {
+    padding-block: 44px 30px;
+    border-top: 1px solid var(--line);
+}
+
+.section-heading {
+    margin-bottom: 32px;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.section-heading h2,
+.inspiration h2,
+.tableau-section h2 {
+    margin-bottom: 0;
+    font-size: clamp(34px, 4.3vw, 50px);
+    line-height: 1.1;
+}
+
+.section-heading > p {
+    max-width: 340px;
+    margin-bottom: 4px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.trip-index {
+    margin: 28px 0 75px;
+    padding: 23px 26px 20px;
+    border: 1px solid var(--line);
+    background: #eeeee5;
+}
+
+.index-label {
+    margin: 0 0 15px;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+.trip-index ol {
+    margin: 0;
+    padding-left: 21px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+}
+
+.trip-index ol > li {
+    padding-left: 4px;
+    color: var(--terracotta);
+    font-family: var(--serif);
+    font-size: 15px;
+}
+
+.trip-index ol > li > a {
+    color: var(--deep-sage);
+    font-weight: 700;
+    text-decoration-color: #aab8a7;
+    text-underline-offset: 3px;
+}
+
+.trip-index ul {
+    margin: 8px 0 0;
+    padding-left: 16px;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 11px;
+    line-height: 1.55;
+}
+
+.future-section {
+    padding-block: 52px 26px;
+    border-top: 1px solid var(--line);
+}
+
+.future-destinations {
+    margin: 34px 0 55px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.future-card {
+    overflow: hidden;
+    border: 1px solid #e2e3da;
+    background: var(--card);
+    box-shadow: 0 10px 28px #28372c0d;
+}
+
+.future-art {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    margin: 0;
+    overflow: hidden;
+    background: #d8e7e3;
+}
+
+.future-art svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.future-art figcaption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 28px 17px 12px;
+    color: #fffefa;
+    background: linear-gradient(transparent, #1b302ad9);
+    font-family: var(--serif);
+    font-size: 16px;
+}
+
+.future-copy {
+    padding: 24px 25px 27px;
+}
+
+.future-copy .eyebrow {
+    margin-bottom: 8px;
+}
+
+.future-copy h3 {
+    margin: 0 0 10px;
+    font-size: 34px;
+}
+
+.future-copy > p:last-child {
+    margin: 0;
+    color: #59655d;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.continent-goal {
+    padding: 30px;
+    border: 1px solid #d6ded2;
+    background: #ebeee6;
+}
+
+.goal-heading {
+    margin-bottom: 23px;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.goal-heading .eyebrow {
+    margin-bottom: 6px;
+}
+
+.goal-heading h3 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.goal-heading > p {
+    margin: 0;
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+    color: var(--muted);
+}
+
+.goal-heading > p strong {
+    color: var(--terracotta);
+    font-family: var(--serif);
+    font-size: 29px;
+    font-weight: 500;
+}
+
+.goal-heading > p span {
+    font-size: 11px;
+}
+
+.continent-list {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 9px;
+    list-style: none;
+}
+
+.continent-list li {
+    min-height: 118px;
+    padding: 13px 8px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid #d7ddd2;
+    color: var(--deep-sage);
+    background: #f8f7f1;
+    text-align: center;
+}
+
+.continent-check {
+    width: 29px;
+    height: 29px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #b6c1b1;
+    border-radius: 50%;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.continent-list li.visited .continent-check {
+    border-color: var(--deep-sage);
+    color: #fffefa;
+    background: var(--deep-sage);
+}
+
+.continent-list li.future {
+    border-color: #d9b8a6;
+    background: #fbf3ed;
+}
+
+.continent-list li.future .continent-check {
+    border-color: var(--terracotta);
+    color: var(--terracotta);
+}
+
+.continent-list li > span:nth-child(2) {
+    font-family: var(--serif);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.continent-list small {
+    color: var(--muted);
+    font-size: 9px;
+    line-height: 1.3;
+}
+
+.goal-note {
+    margin: 17px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+}
+
+.antarctica-video {
+    max-width: 850px;
+    margin: 54px auto 0;
+}
+
+.antarctica-video h3 {
+    margin: 0 0 18px;
+    font-size: clamp(30px, 4vw, 40px);
+}
+
+.antarctica-caption {
+    margin: 15px 0 3px;
+    color: var(--deep-sage);
+    font-family: var(--serif);
+    font-size: 16px;
+}
+
+.antarctica-credit {
+    margin: 0;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: .04em;
+}
+
+.destination {
+    margin: 0 0 82px;
+    display: grid;
+    grid-template-columns: 1.1fr .8fr;
+    align-items: center;
+    gap: clamp(42px, 9vw, 118px);
+}
+
+.destination-reverse .destination-photo {
+    order: 2;
+}
+
+.destination-photo {
+    position: relative;
+    height: 390px;
+    margin: 0;
+    padding: 9px;
+    background: var(--card);
+    box-shadow: 0 12px 34px #28372c14;
+}
+
+.destination-photo img {
+    object-position: center;
+}
+
+.destination-photo figcaption {
+    position: absolute;
+    right: 9px;
+    bottom: 9px;
+    left: 9px;
+    min-height: 42px;
+    padding: 8px 12px;
+    color: #fffefa;
+    background: linear-gradient(transparent, #17241ec9);
+}
+
+.destination-photo figcaption span {
+    color: #fffefa;
+}
+
+.destination-copy {
+    max-width: 430px;
+    padding-block: 14px;
+}
+
+.destination-copy h3 {
+    margin: 0 0 18px;
+    font-size: clamp(42px, 5vw, 60px);
+    line-height: 1;
+}
+
+.destination-copy > p:not(.eyebrow):not(.favorite) {
+    margin-bottom: 20px;
+    color: #59655d;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.favorite {
+    margin: 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    color: var(--deep-sage);
+    font-family: var(--serif);
+    font-size: 14px;
+    font-style: italic;
+}
+
+.favorite span {
+    margin-right: 8px;
+    color: var(--terracotta);
+    font-family: var(--sans);
+    font-size: 9px;
+    font-style: normal;
+    font-weight: 800;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.destination-kenya {
+    grid-template-columns: 1.1fr .8fr;
+}
+
+.kenya-gallery {
+    min-height: 395px;
+    display: grid;
+    grid-template-columns: 1.25fr .75fr;
+    align-items: end;
+    gap: 13px;
+}
+
+.kenya-gallery figure {
+    position: relative;
+    margin: 0;
+    padding: 8px;
+    background: var(--card);
+    box-shadow: 0 12px 34px #28372c14;
+}
+
+.kenya-main-photo {
+    height: 360px;
+}
+
+.kenya-detail-photo {
+    height: 235px;
+    margin-bottom: 25px !important;
+    transform: rotate(2deg);
+}
+
+.kenya-gallery figcaption {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    left: 8px;
+    min-height: 36px;
+    padding: 7px 9px;
+    color: #fffefa;
+    background: linear-gradient(transparent, #17241ec9);
+    font-size: 11px;
+}
+
+.inspiration {
+    margin-top: 20px;
+    margin-bottom: 82px;
+    padding: clamp(36px, 7vw, 72px);
+    color: #f7f5ec;
+    background: var(--deep-sage);
+    text-align: center;
+}
+
+.inspiration .eyebrow {
+    color: #d8ad8f;
+}
+
+.inspiration h2 {
+    color: #fffefa;
+}
+
+.inspiration > p:not(.eyebrow) {
+    max-width: 580px;
+    margin: 20px auto 18px;
+    color: #e0e7dd;
+    font-size: 15px;
+}
+
+.text-link {
+    color: #f3d4bd;
+    font-size: 13px;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.text-link span {
+    padding-left: 7px;
+}
+
+.extras {
+    padding-bottom: 84px;
+}
+
+.video-section {
+    max-width: 780px;
+    margin: 0 auto 62px;
+}
+
+.tableau-section {
+    padding-top: 37px;
+    border-top: 1px solid var(--line);
+}
+
+.compact-heading {
+    min-height: 100px;
+    margin-bottom: 20px;
+    align-items: end;
+}
+
+.compact-heading h2,
+.tableau-section h2 {
+    font-size: 36px;
+}
+
+.compact-heading > p {
+    max-width: 220px;
+    font-size: 12px;
+}
+
+.video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #dce7df;
+    box-shadow: 0 10px 26px #28372c18;
+}
+
+.video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-credit {
+    margin: 9px 0 0;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.video-credit a {
+    text-underline-offset: 3px;
+}
+
+.tableau-section h2 {
+    margin-bottom: 12px;
+}
+
+.tableau-intro {
+    max-width: 720px;
+    margin-bottom: 19px;
+    color: #59655d;
+    font-size: 15px;
+}
+
+.tableau-live-container {
+    width: 100%;
+    margin-top: 24px;
+    overflow: hidden;
+    border: 1px solid #d9ded5;
+    background: #fffefa;
+    box-shadow: 0 12px 34px #28372c14;
+}
+
+.tableau-viz-shell {
+    position: relative;
+    width: 100%;
+    height: clamp(560px, 72vw, 820px);
+    overflow: hidden;
+}
+
+.tableau-viz-shell tableau-viz,
+.tableau-viz-shell iframe {
+    position: absolute;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    border: 0;
+}
+
+.tableau-viz-shell tableau-viz {
+    display: block;
+    max-width: 100%;
+}
+
+.tableau-viz-shell noscript {
+    padding: 24px;
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.tableau-placeholder {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--deep-sage);
+    background: #ecefe7;
+    text-align: center;
+}
+
+.tableau-placeholder[hidden] {
+    display: none;
+}
+
+.placeholder-mark {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #9eafa0;
+    border-radius: 50%;
+    color: #fffefa;
+    background: var(--sage);
+    font-family: var(--serif);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.tableau-placeholder strong {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.tableau-placeholder > span:not(.placeholder-mark) {
+    max-width: 430px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.tableau-placeholder a {
+    margin-top: 5px;
+    color: var(--deep-sage);
+    font-size: 13px;
+    font-weight: 750;
+    text-underline-offset: 4px;
+}
+
+.site-footer {
+    padding: 25px 0 16px;
+    border-top: 1px solid var(--line);
+    background: #eeeee6;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-sites {
+    max-width: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 7px 18px;
+}
+
+.footer-sites h2 {
+    width: 100%;
+    margin: 0;
+    color: var(--terracotta);
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .14em;
+    text-align: right;
+    text-transform: uppercase;
+}
+
+.footer-sites a {
+    color: var(--deep-sage);
+    font-size: 12px;
+    font-weight: 750;
+    text-decoration-color: #a7b5a3;
+    text-underline-offset: 4px;
+}
+
+.footer-inner p {
+    margin: 0;
+    color: var(--muted);
+    font-family: var(--serif);
+    font-size: 14px;
+    font-style: italic;
+}
+
+.footer-inner p span {
+    color: var(--terracotta);
+}
+
+.footer-inner a {
+    color: var(--deep-sage);
+    font-size: 12px;
+    font-weight: 750;
+    text-decoration-color: #a7b5a3;
+    text-underline-offset: 4px;
+}
+
+.footer-note {
+    width: min(1120px, calc(100% - 56px));
+    margin: 9px auto 0;
+    color: #8a9189;
+    font-size: 10px;
+    text-align: right;
+}
+
+@media (max-width: 850px) {
+    .site-header {
+        padding-inline: 24px;
+    }
+
+    .site-header .main-nav {
+        flex-basis: 100%;
+        justify-content: flex-start;
+    }
+
+    .hero {
+        min-height: 0;
+        gap: 42px;
+    }
+
+    .hero-photo {
+        height: 350px;
+    }
+
+    .trip-index ol {
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 18px;
+    }
+
+    .continent-list {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .future-destinations {
+        gap: 16px;
+    }
+
+    .future-copy {
+        padding: 20px;
+    }
+
+    .destination,
+    .destination-kenya {
+        grid-template-columns: 1fr .85fr;
+        gap: 38px;
+    }
+
+    .destination-photo {
+        height: 330px;
+    }
+
+    .kenya-gallery {
+        min-height: 330px;
+        gap: 9px;
+    }
+
+    .kenya-main-photo {
+        height: 300px;
+    }
+
+    .kenya-detail-photo {
+        height: 205px;
+    }
+
+}
+
+@media (max-width: 620px) {
+    .page-width {
+        width: min(100% - 36px, 500px);
+    }
+
+    .site-header {
+        padding: 12px 18px 14px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .main-nav {
+        justify-content: flex-start;
+        column-gap: 16px;
+        row-gap: 5px;
+    }
+
+    .hero {
+        padding-block: 50px 62px;
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    h1 {
+        max-width: 480px;
+        font-size: clamp(44px, 12vw, 62px);
+    }
+
+    .hero-intro {
+        font-size: 15px;
+    }
+
+    .hero-photo {
+        width: calc(100% - 12px);
+        height: min(88vw, 390px);
+        margin-left: 4px;
+    }
+
+    .photo-stamp {
+        right: -17px;
+        width: 62px;
+        height: 62px;
+        font-size: 13px;
+    }
+
+    .travel-section {
+        padding-top: 32px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .section-heading > p {
+        max-width: 430px;
+        margin: 0;
+    }
+
+    .trip-index {
+        margin: 22px 0 55px;
+        padding: 18px;
+    }
+
+    .trip-index ol {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px 10px;
+    }
+
+    .future-section {
+        padding-top: 36px;
+    }
+
+    .future-destinations {
+        margin: 24px 0 38px;
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .future-art {
+        aspect-ratio: 1.65 / 1;
+    }
+
+    .future-copy {
+        padding: 20px 21px 23px;
+    }
+
+    .future-copy h3 {
+        font-size: 31px;
+    }
+
+    .continent-goal {
+        padding: 22px 17px;
+    }
+
+    .goal-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .goal-heading h3 {
+        font-size: 28px;
+    }
+
+    .continent-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .continent-list li {
+        min-height: 105px;
+    }
+
+    .destination,
+    .destination.destination-kenya {
+        margin-bottom: 58px;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .destination-reverse .destination-photo {
+        order: 0;
+    }
+
+    .destination-photo {
+        height: min(82vw, 370px);
+    }
+
+    .destination-copy {
+        max-width: none;
+        padding-top: 0;
+    }
+
+    .destination-copy h3 {
+        font-size: 48px;
+    }
+
+    .kenya-gallery {
+        min-height: 0;
+        grid-template-columns: 1.15fr .85fr;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .kenya-main-photo {
+        height: min(80vw, 330px);
+    }
+
+    .kenya-detail-photo {
+        height: min(56vw, 230px);
+        margin-bottom: 0 !important;
+    }
+
+    .kenya-gallery figcaption {
+        font-size: 9px;
+    }
+
+    .inspiration {
+        margin-bottom: 60px;
+        padding: 38px 23px;
+    }
+
+    .extras {padding-bottom:58px}
+
+    .compact-heading {
+        min-height: 0;
+    }
+
+    .compact-heading > p {
+        max-width: 400px;
+    }
+
+    .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .footer-sites {
+        justify-content: flex-start;
+        gap: 7px 15px;
+    }
+
+    .footer-sites h2 {
+        text-align: left;
+    }
+
+    .footer-note {
+        width: min(100% - 36px, 500px);
+        margin-top: 12px;
+        text-align: left;
+    }
+}
